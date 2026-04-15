@@ -17,7 +17,11 @@ export function ControlsTab() {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <div className="text-xs font-semibold uppercase tracking-[0.28em] text-slate-500">HTST Mini Plant</div>
+<<<<<<< HEAD
             <h1 className="text-2xl font-black text-slate-900 dark:text-slate-50">Digital Twin HMI</h1>
+=======
+            <h1 className="text-2xl font-black text-slate-900 dark:text-slate-50">HTST Digital Twin HMI</h1>
+>>>>>>> 26b1202 (second commit for the graph)
           </div>
           <div className="flex flex-wrap items-center gap-2">
             <Badge variant={process_status === 'RUNNING' ? 'default' : 'secondary'}>{process_status}</Badge>

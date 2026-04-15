@@ -19,10 +19,17 @@ export function Navbar() {
             {/* Logo/Title */}
             <div className="flex items-center gap-3">
               <div className="text-2xl font-bold text-blue-600 dark:text-blue-400">
+<<<<<<< HEAD
                 ⚙️ Conveyor HMI
               </div>
               <span className="text-sm text-gray-500 dark:text-gray-400">
                 Sorting System v1.0
+=======
+                ⚙️ HTST HMI
+              </div>
+              <span className="text-sm text-gray-500 dark:text-gray-400">
+                Pasteurization Mini Plant v1.0
+>>>>>>> 26b1202 (second commit for the graph)
               </span>
             </div>
 
@@ -55,10 +62,32 @@ export function Navbar() {
 function ThemeToggle() {
   const [theme, set_theme] = React.useState<'light' | 'dark'>('light');
 
+<<<<<<< HEAD
   const toggle_theme = (): void => {
     const new_theme = theme === 'light' ? 'dark' : 'light';
     set_theme(new_theme);
     document.documentElement.classList.toggle('dark');
+=======
+  React.useEffect(() => {
+    const update_theme = () => {
+      set_theme(document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+    };
+
+    update_theme();
+
+    const observer = new MutationObserver(update_theme);
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ['class'],
+    });
+
+    return () => observer.disconnect();
+  }, []);
+
+  const toggle_theme = (): void => {
+    const new_theme = theme === 'light' ? 'dark' : 'light';
+    document.documentElement.classList.toggle('dark', new_theme === 'dark');
+>>>>>>> 26b1202 (second commit for the graph)
   };
 
   return (

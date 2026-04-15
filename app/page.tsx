@@ -30,7 +30,11 @@ export default function LoginPage() {
       <div className="relative z-10 w-full max-w-md p-8 rounded-2xl border border-gray-200 bg-white/80 backdrop-blur-lg shadow-2xl">
         <div className="text-center mb-8">
           <h1 className="text-3xl font-bold text-gray-900">System Login</h1>
+<<<<<<< HEAD
           <p className="text-gray-500 mt-2 text-sm">Conveyor Digital Twin v1.0</p>
+=======
+          <p className="text-gray-500 mt-2 text-sm">HTST Digital Twin HMI v1.0</p>
+>>>>>>> 26b1202 (second commit for the graph)
         </div>
 
         {/* Error Message Manual (Tanpa perlu komponen Alert biar ga error) */}
